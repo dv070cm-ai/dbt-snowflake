@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    database: analytics_db
+    schema: raw
+    tables:
+      - name: clientes_raw
+      - name: productos_raw
+      - name: ventas_raw

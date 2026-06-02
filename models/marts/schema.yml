@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: dim_clientes
+    columns:
+      - name: cliente_id
+        # tests: [unique, not_null]  # Comentado temporalmente
+
+  - name: dim_productos
+    columns:
+      - name: producto_id
+        # tests: [unique, not_null]
+
+  - name: fct_ventas
+    columns:
+      - name: venta_id
+        # tests: [unique, not_null]
+      - name: total_venta
+        # tests: [not_null]
